@@ -1,9 +1,9 @@
 ### Hi there 👋 I'm Sivagnanam Kokilan
 **Senior AWS Cloud Engineer | Cloud & Hybrid Infrastructure Lead (20+ Yrs IT | 10 Yrs GCC)**
 
-- 📄 **Interactive 2-Page CV:** [shivakokilan.github.io](https://github.io)
-- ✉️ **Cover Letter:** [shivakokilan.github.io/cover-letter.html](https://github.iocover-letter.html)
-- 💼 **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+- 📄 **Interactive 2-Page CV:** [shivakokilan.github.io](https://shivakokilan.github.io)
+- ✉️ **Cover Letter:** [shivakokilan.github.io/cover-letter.html](https://shivakokilan.github.io/cover-letter.html)
+- 💼 **LinkedIn:** [://linkedin.com/in/sivagnanamk](https://www.://linkedin.com/in/sivagnanamk)
 - 📍 **Location:** Chennai, India — *Immediate Joiner | Open to UAE, Saudi Arabia, Qatar & India*
 
 #### 🛠️ Core Cloud & DevOps Stack
