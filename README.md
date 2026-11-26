@@ -3,7 +3,7 @@
 
 - 📄 **Interactive 2-Page CV:** [shivakokilan.github.io](https://shivakokilan.github.io)
 - ✉️ **Cover Letter:** [shivakokilan.github.io/cover-letter.html](https://shivakokilan.github.io/cover-letter.html)
-- 💼 **LinkedIn:** [://linkedin.com/in/sivagnanamk](https://www.://linkedin.com/in/sivagnanamk)
+- 💼 **LinkedIn:** [linkedin.com/in/sivagnanamk](linkedin.com/in/sivagnanamk)
 - 📍 **Location:** Chennai, India — *Immediate Joiner | Open to UAE, Saudi Arabia, Qatar & India*
 
 #### 🛠️ Core Cloud & DevOps Stack
