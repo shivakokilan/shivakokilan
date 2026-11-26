@@ -1,16 +1,12 @@
-## Hi there 👋
+### Hi there 👋 I'm Sivagnanam Kokilan
+**Senior AWS Cloud Engineer | Cloud & Hybrid Infrastructure Lead (20+ Yrs IT | 10 Yrs GCC)**
 
-<!--
-**shivakokilan/shivakokilan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 📄 **Interactive 2-Page CV:** [shivakokilan.github.io](https://github.io)
+- ✉️ **Cover Letter:** [shivakokilan.github.io/cover-letter.html](https://github.iocover-letter.html)
+- 💼 **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)
+- 📍 **Location:** Chennai, India — *Immediate Joiner | Open to UAE, Saudi Arabia, Qatar & India*
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Core Cloud & DevOps Stack
+- **AWS Cloud:** Control Tower, Landing Zone, EC2, S3, RDS, FSx, VPC, Transit Gateway, Direct Connect, IAM, KMS, WAF
+- **IaC & Automation:** Terraform, AWS CloudFormation, GitHub Actions, Jenkins, Docker, Kubernetes, Ansible, Python
+- **Enterprise Networking & Security:** SD-WAN, Sophos & SonicWall Firewalls, Site-to-Site/SSL VPN, Zero Trust, ITIL Governance
